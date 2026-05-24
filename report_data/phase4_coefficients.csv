@@ -1,0 +1,30 @@
+Feature,Coefficient
+sales,73.57099038164387
+revenue_per_unit,24.453166070455946
+sub_category_Binders,8.716270310582454
+category_Technology,6.249904163390667
+category_Office Supplies,5.682266934990524
+sub_category_Furnishings,4.286544837214834
+sub_category_Paper,2.494641973501376
+sub_category_Envelopes,1.9691723889476487
+sub_category_Fasteners,1.9477318245664585
+sub_category_Labels,1.6257296181887686
+segment_Home Office,0.7682863639458745
+segment_Corporate,0.6592068354909528
+sub_category_Art,0.6114356145796112
+is_returned,0.3515970264404229
+sub_category_Copiers,0.24943241120450182
+ship_mode_Standard Class,-0.5904137825597316
+ship_mode_Same Day,-1.0318483267518104
+ship_mode_Second Class,-1.0922322620982499
+sub_category_Supplies,-1.825399461986688
+sub_category_Appliances,-1.887707788284864
+quantity,-4.213159163361472
+sub_category_Storage,-4.918293006325259
+sub_category_Chairs,-6.16012861265578
+sub_category_Phones,-6.5885946205597525
+sub_category_Bookcases,-7.287204811338668
+sub_category_Machines,-12.41212616115173
+high_discount,-13.8932275225686
+sub_category_Tables,-23.885491909271153
+discount,-32.39112049240091
